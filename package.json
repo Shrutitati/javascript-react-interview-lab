@@ -1,0 +1,14 @@
+{
+  "name": "javascript-react-interview-lab",
+  "version": "1.0.0",
+  "description": "JavaScript and React interview preparation workspace",
+  "main": "baseline.js",
+  "scripts": {
+    "test": "node --test",
+    "baseline": "node baseline.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -36,7 +36,7 @@ Explain React rendering and state updates. Cover:
 
 Depth target: explain not only what each concept does, but why it is used and when it can hurt correctness or performance.
 
-## Recording template
+## Recording templaten
 
 - JavaScript score:
 - React concept score:

@@ -17,4 +17,10 @@ function debounce(fn, wait) {
   return debounced;
 }
 
-module.exports = { debounce };
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { debounce };
+}
+
+if (typeof window !== 'undefined') {
+  window.debounce = debounce;
+}

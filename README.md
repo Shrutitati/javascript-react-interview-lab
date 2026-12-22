@@ -34,6 +34,12 @@ Requires Node.js LTS and Git.
 npm test
 ```
 
+## Debounce browser demo
+
+Open `debounce-demo.html` in a browser to try the debounce exercise with a live
+input, a quick-typing simulation, and a cancel button. The page loads the same
+`baseline.js` implementation used by the Node tests.
+
 ## Branch workflow
 
 Keep `main` releasable. Create a short-lived branch for each task, for example:
